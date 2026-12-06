@@ -1,4 +1,3 @@
-
 # RNN Sentiment Analysis
 
 ## Project Overview
