@@ -36,7 +36,6 @@ The model performance can be evaluated using:
 - Accuracy
 - Loss
 
-Add your actual test accuracy and loss after running the notebook.
 
 ## Key Learnings
 - Understanding Recurrent Neural Networks.
